@@ -1,0 +1,87 @@
+:root {
+  /* colors */
+  --colors-grey-1: #a7a7a7;
+  --colors-grey-2: #888888;
+  --colors-grey-3: #5d5d5d;
+  --colors-font: #000000;
+  --colors-font-70: rgba(0, 0, 0, 0.7);
+  --colors-white: #ffffff;
+  --colors-lime-green: #a3d069;
+  --colors-dark-green: #244734;
+  --colors-cream: #f3e8ca;
+  --colors-carrot: #ea4d20;
+  --colors-yellow: #e8c951;
+  --colors-black: #000000;
+
+  /* padding */
+  --padding-mobile-x-none: 0;
+  --padding-mobile-x-small: 6;
+  --padding-mobile-x-medium: 10;
+  --padding-mobile-x-large: 14;
+  --padding-mobile-x-x-large: 20;
+
+  --padding-mobile-y-small: 6;
+  --padding-mobile-y-medium: 10;
+  --padding-mobile-y-large: 14;
+  --padding-mobile-y-none: 0;
+  --padding-mobile-y-x-large: 20;
+
+  --padding-desktop-x-none: 0;
+  --padding-desktop-x-small: 10;
+  --padding-desktop-x-medium: 15;
+  --padding-desktop-x-large: 20;
+  --padding-desktop-x-x-large: 25;
+
+  --padding-desktop-y-none: 0;
+  --padding-desktop-y-small: 10;
+  --padding-desktop-y-medium: 15;
+  --padding-desktop-y-large: 20;
+  --padding-desktop-y-x-large: 25;
+
+  /* radius */
+  --radius-desktop-small: 12;
+  --radius-desktop-medium: 16;
+  --radius-desktop-large: 20;
+  --radius-desktop-x-large: 24;
+  --radius-desktop-full: 100;
+
+  --radius-mobile-small: 10;
+  --radius-mobile-large: 18;
+  --radius-mobile-medium: 14;
+  --radius-mobile-x-large: 22;
+  --radius-mobile-full: 100;
+
+  /* gap */
+  --gap-desktop-none: 0;
+  --gap-desktop-small: 10;
+  --gap-desktop-large: 20;
+  --gap-desktop-medium: 14;
+  --gap-desktop-x-large: 26;
+
+  --gap-mobile-none: 0;
+  --gap-mobile-small: 8;
+  --gap-mobile-medium: 12;
+  --gap-mobile-large: 16;
+  --gap-mobile-x-large: 25;
+
+  /* margin */
+  --margin-mobile-y-none: 0;
+  --margin-mobile-y-small: 8;
+  --margin-mobile-y-medium: 10;
+  --margin-mobile-y-large: 15;
+
+  --margin-mobile-x-none: 0;
+  --margin-mobile-x-small: 6;
+  --margin-mobile-x-medium: 10;
+  --margin-mobile-x-large: 14;
+
+  --margin-desktop-x-none: 0;
+  --margin-desktop-x-small: 10;
+  --margin-desktop-x-medium: 15;
+  --margin-desktop-x-large: 20;
+
+  --margin-desktop-y-large: 20;
+  --margin-desktop-y-none: 0;
+  --margin-desktop-y-small: 10;
+  --margin-desktop-y-medium: 15;
+}
