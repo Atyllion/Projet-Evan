@@ -13,6 +13,10 @@
   cursor: pointer;
 }
 
+.section {
+  /* todo */
+}
+
 html.menu-open,
 body.menu-open {
   overflow: hidden;
