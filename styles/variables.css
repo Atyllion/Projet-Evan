@@ -1,3 +1,73 @@
+/* Polices locales (assets/fonts) */
+
+@font-face {
+  font-family: "Horizon";
+  src:
+    url("../assets/fonts/Horizon/Horizon.woff2") format("woff2"),
+    url("../assets/fonts/Horizon/Horizon.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Horizon Outlined";
+  src:
+    url("../assets/fonts/Horizon/Horizon_Outlined.woff2") format("woff2"),
+    url("../assets/fonts/Horizon/Horizon_Outlined.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* colors */
   --colors-grey-1: #a7a7a7;
@@ -15,9 +85,9 @@
   --colors-black: #000000;
 
   /* typography */
-  --font-family-display: "Boldonse", sans-serif;
-  --font-family-heading: "Manrope", sans-serif;
-  --font-family-body: "Lato", sans-serif;
+  --font-family-display: "Horizon", system-ui, sans-serif;
+  --font-family-heading: "Horizon", system-ui, sans-serif;
+  --font-family-body: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --font-size-h1: 34px;
   --font-size-h2: 26px;
@@ -65,7 +135,9 @@
   --margin-y-small: 8px;
   --margin-y-medium: 10px;
   --margin-y-large: 15px;
-  
+
+  /* layout */
+  --navbar-height: calc(100px + (var(--padding-y-medium) * 2));
 }
 
 @media (width > 1024px) {
@@ -147,19 +219,19 @@
 .font-h2-bold {
   font-family: var(--font-family-heading);
   font-size: var(--font-size-h2);
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-regular);
 }
 
 .font-h3-bold {
   font-family: var(--font-family-heading);
   font-size: var(--font-size-h3);
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-regular);
 }
 
 .font-h4-bold {
   font-family: var(--font-family-heading);
   font-size: var(--font-size-h4);
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-regular);
 }
 
 .font-body-bold {
