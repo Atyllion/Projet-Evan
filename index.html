@@ -4,17 +4,33 @@
     <!-- Metadate -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Page d'acceuille de l'association Evan" />
+    <meta name="description" content="Page d'accueil de l'association Evan" />
     <!-- <link rel="canonical" href="" /> -->
     <!-- <link rel="alternate" hreflang="en" href="https://example.com/en/page" /> -->
 
     <!-- Title -->
     <title>Association Evan</title>
 
+    <!-- Fonts -->
+    <link
+      rel="preload"
+      href="./assets/fonts/Horizon/Horizon.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="./assets/fonts/Poppins/Poppins-Regular.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+
     <!-- Style -->
     <link rel="stylesheet" href="./styles/reset.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
 
     <!-- components style -->
     <link rel="stylesheet" href="./styles/components/navbar.css" />
@@ -28,18 +44,226 @@
     <link rel="stylesheet" href="./styles/components/footer.css" />
 
     <!-- Script -->
-    <script src="./script.js"></script>
+    <script src="./script.js" defer></script>
   </head>
 
   <body>
     <!-- Navbar -->
-    <nav class="navbar" id="navbar"></nav>
+    <nav
+      class="navbar gap-small padding-y-medium padding-x-x-large"
+      id="navbar"
+    >
+      <a class="navbar_logo" href="#" aria-label="Association Evan — accueil">
+        <img
+          class="navbar_logo-img"
+          src="./assets/logo/Logo-Evan.png"
+          alt="logo association Evan"
+          role="img"
+        />
+      </a>
+
+      <ul
+        class="navbar_links font-body gap-large padding-y-medium padding-x-medium"
+      >
+        <li><a href="#whoweare">Qui sommes nous ?</a></li>
+        <li><a href="#numbers">Chiffres clés</a></li>
+        <li><a href="#events">Nos prochains évènements</a></li>
+        <li><a href="#partners">Partenaires</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button
+        class="button navbar_burger"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-controls="mobileMenu"
+        aria-expanded="false"
+      >
+        <img
+          src="./assets/icons/burger-menu.svg"
+          alt="burger menu"
+          role="img"
+        />
+      </button>
+    </nav>
+
+    <!-- Mobile - Menu -->
+    <div
+      class="mobile_menu padding-y-medium padding-x-x-large gap-x-large"
+      id="mobileMenu"
+      aria-label="Menu mobile"
+      inert
+    >
+      <!-- top -->
+      <div class="mobile_menu-header gap-medium">
+        <img src="./assets/logo/Logo-Evan.png" alt="Logo Evan" />
+        <button
+          class="button mobile_menu-close"
+          type="button"
+          aria-label="Fermer le menu"
+        >
+          <img src="./assets/icons/close.svg" alt="close button" role="img" />
+        </button>
+      </div>
+
+      <!-- list -->
+      <ul class="mobile_menu-nav gap-x-large">
+        
+        <li class="font-h2-bold">
+          <a href="#whoweare">Qui sommes nous ?</a>
+        </li>
+
+        <li class="font-h2-bold">
+          <a href="#numbers">Chiffres clés</a>
+        </li>
+
+        <li class="font-h2-bold">
+          <a href="#events">Nos prochains évènements</a>
+        </li>
+
+        <li class="font-h2-bold">
+          <a href="#partners">Partenaires</a>
+        </li>
+
+        <li class="font-h2-bold">
+          <a href="#contact">Contact</a>
+        </li>
+      </ul>
+
+      <!-- bottom -->
+      <div class="mobile_menu-buttons gap-large">
+        <ul class="mobile_menu-sm gap-large">
+          <li>
+            <a href="#"
+              ><img src="./assets/icons/facebook.png" alt="facebook logo"
+            /></a>
+          </li>
+          <li>
+            <a href="#"
+              ><img src="./assets/icons/youtube.png" alt="youtube logo"
+            /></a>
+          </li>
+          <li>
+            <a href="#"
+              ><img src="./assets/icons/instagram.png" alt="instagram logo"
+            /></a>
+          </li>
+        </ul>
+        <a
+          class="button Ombre_Mobile_small mobile_menu-buttons-main font-h3-bold padding-y-small padding-x-large radius-large"
+          href="#contact"
+        >
+          adhérez dès maintenant !
+        </a>
+      </div>
+    </div>
 
     <!-- Hero -->
     <header class="hero" id="hero"></header>
 
     <!-- Who We Are -->
-    <div class="whoweare" id="whoweare"></div>
+    <div
+      class="whoweare padding-y-x-large padding-x-x-large gap-x-large"
+      id="whoweare"
+    >
+      <!-- header -->
+      <div class="whoweare_header gap-x-large">
+        <h2 class="whoweare_header-title font-h2-bold">Qui sommes nous ?</h2>
+        <img
+          src="./assets/underlines/whoweare.svg"
+          alt="separation line"
+          role="img"
+        />
+      </div>
+
+      <!-- Creation -->
+      <div class="whoweare_section creation gap-large">
+        <div class="section_text gap-medium">
+          <h3 class="section_title font-h3-bold">Création</h3>
+          <p class="section_paragraph font-body">
+            Créé en 2022 par Thomas Desbrosse après une virée en van à travers
+            les routes de la Vienne. <br />
+
+            Nos objectifs sont d’aider les citoyens à réaliser des économies
+            tout en aidant la planète, à travers le prisme de l’upcycling, et de
+            rassembler une grande variété de profils autour d’une cause majeur,
+            avec comme volonté de mettre en lumière les intérêts bénéfiques du
+            recyclage et de la récupération.
+          </p>
+        </div>
+
+        <img
+          class="section_img radius-large"
+          src=""
+          alt="image d'illustration création assos"
+        />
+      </div>
+
+      <!-- Concept -->
+      <div class="whoweare_section concept gap-large">
+        <div class="section_text gap-medium">
+          <h3 class="section_title font-h3-bold">Concept</h3>
+          <p class="section_paragraph font-body">
+            Le concept de l’association est d’aller à la rencontre des habitants
+            de Poitiers et ses alentours, a bord de notre fidèle destrier :
+            Evan, pour leurs transmettre les valeurs du recyclage et de
+            l’éco-citoyenneté tout en leurs donnant les outils et les
+            connaissances nécessaire. <br />
+
+            Nous pensons que l’éducation est le facteur principal qui nous
+            permettra d’agir ensemble pour la planète en temps que citoyen, et
+            cela passe par le plus petits des gestes du quotidien.
+          </p>
+        </div>
+
+        <img
+          class="section_img radius-large"
+          src=""
+          alt="image d'illustration concept assos"
+        />
+      </div>
+
+      <!-- Actions -->
+      <div class="whoweare_section actions gap-large">
+        <div class="section_text gap-medium">
+          <h3 class="section_title font-h3-bold">Nos actions</h3>
+          <p class="section_paragraph font-body">
+            Nous intervenons au plus prêt des gens à travers divers ateliers et
+            rendez-vous partout à Poitiers, nous nous déplaçons sur place et
+            grâce a une équipe hybride composer de bénévole engager à l’année et
+            d’expert en tout genre nous vous aidons à réparer et a apprendre à
+            réparer vos objets.
+          </p>
+        </div>
+
+        <img
+          class="section_img radius-large"
+          src=""
+          alt="image d'illustration nos action assos"
+        />
+      </div>
+
+      <!-- Values -->
+      <div class="whoweare_section values gap-large">
+        <div class="section_text gap-medium">
+          <h3 class="section_title font-h3-bold">Valeurs</h3>
+          <p class="section_paragraph font-body">
+            L’éco-citoyenneté est la valeur fondatrice de l’association, c’est
+            elle qui nous à donner envie de partager nos savoirs et à nous
+            investir pour l’environnement, cette valeurs est à mi-chemin entre
+            les valeurs environnementales qui visent à protéger la nature et les
+            valeurs citoyennes qui mettent en avant le vivre ensemble et la
+            solidarité.
+          </p>
+        </div>
+
+        <img
+          class="section_img radius-large"
+          src=""
+          alt="image d'illustration nos valeurs assos"
+        />
+      </div>
+    </div>
 
     <!-- Key Numbers -->
     <div class="numbers" id="numbers"></div>
@@ -51,7 +275,68 @@
     <div class="partners" id="partners"></div>
 
     <!-- CTA -->
-    <div class="cta" id="cta"></div>
+    <div class="cta padding-y-large padding-x-large gap-x-large" id="cta">
+      <div class="cta_mobile">
+        <!-- header -->
+        <div class="cta_header gap-x-large">
+          <h2 class="font-h2-bold">Rejoignez nous !</h2>
+          <img
+            src="./assets/underlines/CTA.svg"
+            alt="separation line"
+            role="img"
+          />
+        </div>
+
+        <!-- section 1 -->
+        <div class="cta_section gap-x-large">
+          <p class="cta_section-paragraph font-body">
+            En 2025, notre association a plus que jamais grandi, grâce au
+            dévouement de dizaines de bénévoles et de professionnels, dans toute
+            la Vienne et ailleurs en France. <br />
+            <br />
+            Mais notre travail n’est pas terminé !
+          </p>
+          <img alt="image d'illustration de la section 'Rejoignez-nous'" />
+        </div>
+
+        <!-- section 2 -->
+        <div class="cta_section gap-x-large">
+          <p class="cta_section-paragraph font-body">
+            Nous avons partagé nos valeurs et organisé des dizaines d’ateliers.
+            Ces expériences nous ont encore plus motivés à poursuivre nos
+            actions pour que, tous ensemble, nous contribuions à créer un avenir
+            meilleur. <br />
+            <br />
+            Plus que jamais, l’éducation et les actions concrètes sont
+            essentielles pour faire face aux défis de demain.
+          </p>
+          <img alt="image d'illustration de la section 'Rejoignez-nous'" />
+        </div>
+
+        <!-- section 3 -->
+        <div class="cta_section gap-x-large">
+          <p class="cta_section-paragraph font-body">
+            Vous souhaitez nous soutenir ? Aidez-nous à faire avancer la cause
+            de l’écocitoyenneté et à sensibiliser chacun à l’impact de nos
+            gestes quotidiens sur la planète. Rejoignez-nous : c’est gratuit !
+          </p>
+          <img alt="image d'illustration de la section 'Rejoignez-nous'" />
+        </div>
+
+        <button
+          class="button cta_button Ombre_Mobile_small font-h3-bold radius-large"
+          type="button"
+        >
+          adhérez dès maintenant !
+        </button>
+      </div>
+
+      <div class="cta_img-desktop">
+        <img class="Ombre_Desktop_medium" src="" alt="image d'illustration de la section 'Rejoignez-nous'" />
+        <img class="Ombre_Desktop_medium" src="" alt="image d'illustration de la section 'Rejoignez-nous'" />
+        <img class="Ombre_Desktop_medium" src="" alt="image d'illustration de la section 'Rejoignez-nous'" />
+      </div>
+    </div>
 
     <!-- contact -->
     <div class="contact" id="contact"></div>

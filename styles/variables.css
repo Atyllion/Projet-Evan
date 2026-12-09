@@ -1,3 +1,73 @@
+/* Polices locales (assets/fonts) */
+
+@font-face {
+  font-family: "Horizon";
+  src:
+    url("../assets/fonts/Horizon/Horizon.woff2") format("woff2"),
+    url("../assets/fonts/Horizon/Horizon.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Horizon Outlined";
+  src:
+    url("../assets/fonts/Horizon/Horizon_Outlined.woff2") format("woff2"),
+    url("../assets/fonts/Horizon/Horizon_Outlined.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* colors */
   --colors-grey-1: #a7a7a7;
@@ -6,82 +76,319 @@
   --colors-font: #000000;
   --colors-font-70: rgba(0, 0, 0, 0.7);
   --colors-white: #ffffff;
-  --colors-lime-green: #a3d069;
-  --colors-dark-green: #244734;
-  --colors-cream: #f3e8ca;
-  --colors-carrot: #ea4d20;
-  --colors-yellow: #e8c951;
+
+  --colors-lime-green: #9abc04;
+  --colors-dark-green: #19532b;
+  --colors-cream: #F3E8CC;
+  --colors-carrot: #F86015;
+  --colors-yellow: #FFCA22;
   --colors-black: #000000;
 
+  /* typography */
+  --font-family-display: "Horizon", system-ui, sans-serif;
+  --font-family-heading: "Horizon", system-ui, sans-serif;
+  --font-family-body: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --font-size-h1: 34px;
+  --font-size-h2: 26px;
+  --font-size-h3: 20px;
+  --font-size-h4: 20px;
+  --font-size-body: 16px;
+
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
   /* padding */
-  --padding-mobile-x-none: 0;
-  --padding-mobile-x-small: 6;
-  --padding-mobile-x-medium: 10;
-  --padding-mobile-x-large: 14;
-  --padding-mobile-x-x-large: 20;
+  --padding-x-none: 0px;
+  --padding-x-small: 6px;
+  --padding-x-medium: 10px;
+  --padding-x-large: 14px;
+  --padding-x-x-large: 20px;
 
-  --padding-mobile-y-small: 6;
-  --padding-mobile-y-medium: 10;
-  --padding-mobile-y-large: 14;
-  --padding-mobile-y-none: 0;
-  --padding-mobile-y-x-large: 20;
-
-  --padding-desktop-x-none: 0;
-  --padding-desktop-x-small: 10;
-  --padding-desktop-x-medium: 15;
-  --padding-desktop-x-large: 20;
-  --padding-desktop-x-x-large: 25;
-
-  --padding-desktop-y-none: 0;
-  --padding-desktop-y-small: 10;
-  --padding-desktop-y-medium: 15;
-  --padding-desktop-y-large: 20;
-  --padding-desktop-y-x-large: 25;
+  --padding-y-none: 0px;
+  --padding-y-small: 6px;
+  --padding-y-medium: 10px;
+  --padding-y-large: 14px;
+  --padding-y-x-large: 20px;
 
   /* radius */
-  --radius-desktop-small: 12;
-  --radius-desktop-medium: 16;
-  --radius-desktop-large: 20;
-  --radius-desktop-x-large: 24;
-  --radius-desktop-full: 100;
-
-  --radius-mobile-small: 10;
-  --radius-mobile-large: 18;
-  --radius-mobile-medium: 14;
-  --radius-mobile-x-large: 22;
-  --radius-mobile-full: 100;
+  --radius-small: 10px;
+  --radius-medium: 14px;
+  --radius-large: 18px;
+  --radius-x-large: 22px;
+  --radius-full: 100px;
 
   /* gap */
-  --gap-desktop-none: 0;
-  --gap-desktop-small: 10;
-  --gap-desktop-large: 20;
-  --gap-desktop-medium: 14;
-  --gap-desktop-x-large: 26;
-
-  --gap-mobile-none: 0;
-  --gap-mobile-small: 8;
-  --gap-mobile-medium: 12;
-  --gap-mobile-large: 16;
-  --gap-mobile-x-large: 25;
+  --gap-none: 0px;
+  --gap-small: 8px;
+  --gap-medium: 12px;
+  --gap-large: 16px;
+  --gap-x-large: 25px;
 
   /* margin */
-  --margin-mobile-y-none: 0;
-  --margin-mobile-y-small: 8;
-  --margin-mobile-y-medium: 10;
-  --margin-mobile-y-large: 15;
+  --margin-x-none: 0px;
+  --margin-x-small: 6px;
+  --margin-x-medium: 10px;
+  --margin-x-large: 14px;
 
-  --margin-mobile-x-none: 0;
-  --margin-mobile-x-small: 6;
-  --margin-mobile-x-medium: 10;
-  --margin-mobile-x-large: 14;
+  --margin-y-none: 0px;
+  --margin-y-small: 8px;
+  --margin-y-medium: 10px;
+  --margin-y-large: 15px;
 
-  --margin-desktop-x-none: 0;
-  --margin-desktop-x-small: 10;
-  --margin-desktop-x-medium: 15;
-  --margin-desktop-x-large: 20;
+  /* layout */
+  --navbar-height: calc(100px + (var(--padding-y-medium) * 2));
+}
 
-  --margin-desktop-y-large: 20;
-  --margin-desktop-y-none: 0;
-  --margin-desktop-y-small: 10;
-  --margin-desktop-y-medium: 15;
+@media (width > 1024px) {
+  :root {
+    --font-size-h1: 40px;
+    --font-size-h2: 32px;
+    --font-size-h3: 24px;
+    --font-size-h4: 20px;
+    --font-size-body: 16px;
+
+    --padding-x-small: 10px;
+    --padding-x-medium: 15px;
+    --padding-x-large: 20px;
+    --padding-x-x-large: 25px;
+
+    --padding-y-small: 10px;
+    --padding-y-medium: 15px;
+    --padding-y-large: 20px;
+    --padding-y-x-large: 25px;
+
+    --radius-small: 12px;
+    --radius-medium: 16px;
+    --radius-large: 20px;
+    --radius-x-large: 24px;
+
+    --gap-small: 10px;
+    --gap-medium: 14px;
+    --gap-large: 20px;
+    --gap-x-large: 26px;
+
+    --margin-x-small: 10px;
+    --margin-x-medium: 15px;
+    --margin-x-large: 20px;
+
+    --margin-y-small: 10px;
+    --margin-y-medium: 15px;
+    --margin-y-large: 20px;
+  }
+}
+
+/* Fonts */
+
+.font-h1 {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-h2 {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-h3 {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-h4 {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-body {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-h1-bold {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-h2-bold {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-h3-bold {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-h4-bold {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-regular);
+}
+
+.font-body-bold {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-bold);
+}
+
+.font-body-italic {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body);
+  font-style: italic;
+  font-weight: var(--font-weight-regular);
+}
+
+/* Spacing */
+
+.padding-x-none {
+  padding-inline: var(--padding-x-none);
+}
+
+.padding-x-small {
+  padding-inline: var(--padding-x-small);
+}
+
+.padding-x-medium {
+  padding-inline: var(--padding-x-medium);
+}
+
+.padding-x-large {
+  padding-inline: var(--padding-x-large);
+}
+
+.padding-x-x-large {
+  padding-inline: var(--padding-x-x-large);
+}
+
+.padding-y-none {
+  padding-block: var(--padding-y-none);
+}
+
+.padding-y-small {
+  padding-block: var(--padding-y-small);
+}
+
+.padding-y-medium {
+  padding-block: var(--padding-y-medium);
+}
+
+.padding-y-large {
+  padding-block: var(--padding-y-large);
+}
+
+.padding-y-x-large {
+  padding-block: var(--padding-y-x-large);
+}
+
+.gap-none {
+  gap: var(--gap-none);
+}
+
+.gap-small {
+  gap: var(--gap-small);
+}
+
+.gap-medium {
+  gap: var(--gap-medium);
+}
+
+.gap-large {
+  gap: var(--gap-large);
+}
+
+.gap-x-large {
+  gap: var(--gap-x-large);
+}
+
+.margin-x-none {
+  margin-inline: var(--margin-x-none);
+}
+
+.margin-x-small {
+  margin-inline: var(--margin-x-small);
+}
+
+.margin-x-medium {
+  margin-inline: var(--margin-x-medium);
+}
+
+.margin-x-large {
+  margin-inline: var(--margin-x-large);
+}
+
+.margin-y-none {
+  margin-block: var(--margin-y-none);
+}
+
+.margin-y-small {
+  margin-block: var(--margin-y-small);
+}
+
+.margin-y-medium {
+  margin-block: var(--margin-y-medium);
+}
+
+.margin-y-large {
+  margin-block: var(--margin-y-large);
+}
+
+.radius-small {
+  border-radius: var(--radius-small);
+}
+
+.radius-medium {
+  border-radius: var(--radius-medium);
+}
+
+.radius-large {
+  border-radius: var(--radius-large);
+}
+
+.radius-x-large {
+  border-radius: var(--radius-x-large);
+}
+
+.radius-full {
+  border-radius: var(--radius-full);
+}
+
+/* Font special */
+
+.Special_1 {
+  font-size: 96px;
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-regular);
+}
+
+.Special_2 {
+  font-size: 10px;
+  font-family: var(--font-family-body);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Effet */
+
+.Ombre_Desktop_small {
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+.Ombre_Desktop_medium {
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.8);
+}
+
+.Ombre_Mobile_small {
+  box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 0.25);
+}
+
+.Ombre_Mobile_medium {
+  box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.5);
 }
