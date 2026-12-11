@@ -138,6 +138,14 @@
 
   /* layout */
   --navbar-height: calc(100px + (var(--padding-y-medium) * 2));
+
+  /* images d'illustration des sections */
+  --section-img-width: 500px;
+  --section-img-height: 300px;
+  --section-img-feather: 8px;
+
+  /* espacement vertical entre les grandes sections */
+  --section-gap: 40px;
 }
 
 @media (width > 1024px) {
@@ -175,6 +183,9 @@
     --margin-y-small: 10px;
     --margin-y-medium: 15px;
     --margin-y-large: 20px;
+
+    --section-img-feather: 12px;
+    --section-gap: 80px;
   }
 }
 

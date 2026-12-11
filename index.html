@@ -59,6 +59,7 @@
           src="./assets/logo/Logo-Evan.webp"
           alt="logo association Evan"
           role="img"
+          loading="lazy"
         />
       </a>
 
@@ -83,6 +84,7 @@
           src="./assets/icons/burger-menu.svg"
           alt="burger menu"
           role="img"
+          loading="lazy"
         />
       </button>
     </nav>
@@ -96,19 +98,27 @@
     >
       <!-- top -->
       <div class="mobile_menu-header gap-medium">
-        <img src="./assets/logo/Logo-Evan.webp" alt="Logo Evan" />
+        <img
+          src="./assets/logo/Logo-Evan.webp"
+          alt="Logo Evan"
+          loading="lazy"
+        />
         <button
           class="button mobile_menu-close"
           type="button"
           aria-label="Fermer le menu"
         >
-          <img src="./assets/icons/close.svg" alt="close button" role="img" />
+          <img
+            src="./assets/icons/close.svg"
+            alt="close button"
+            role="img"
+            loading="lazy"
+          />
         </button>
       </div>
 
       <!-- list -->
       <ul class="mobile_menu-nav gap-x-large">
-        
         <li class="font-h2-bold">
           <a href="#whoweare">Qui sommes nous ?</a>
         </li>
@@ -134,19 +144,23 @@
       <div class="mobile_menu-buttons gap-large">
         <ul class="mobile_menu-sm gap-large">
           <li>
-            <a href="#"
-              ><img src="./assets/icons/facebook.webp" alt="facebook logo"
-            /></a>
+            <a href="#">
+              <img
+                src="./assets/icons/facebook.webp"
+                alt="facebook logo"
+                loading="lazy"
+              />
+            </a>
           </li>
           <li>
-            <a href="#"
-              ><img src="./assets/icons/youtube.webp" alt="youtube logo"
-            /></a>
+            <a href="#">
+              <img src="./assets/icons/youtube.webp" alt="youtube logo" />
+            </a>
           </li>
           <li>
-            <a href="#"
-              ><img src="./assets/icons/instagram.webp" alt="instagram logo"
-            /></a>
+            <a href="#">
+              <img src="./assets/icons/instagram.webp" alt="instagram logo" />
+            </a>
           </li>
         </ul>
         <a
@@ -166,13 +180,14 @@
       class="whoweare padding-y-x-large padding-x-x-large gap-x-large"
       id="whoweare"
     >
-      <!-- header -->
+      <!-- title -->
       <div class="whoweare_header gap-x-large">
         <h2 class="whoweare_header-title font-h2-bold">Qui sommes nous ?</h2>
         <img
           src="./assets/underlines/whoweare.svg"
           alt="separation line"
           role="img"
+          loading="lazy"
         />
       </div>
 
@@ -194,8 +209,9 @@
 
         <img
           class="section_img radius-large"
-          src=""
+          src="./assets/images/whoweare/atelier-2.webp"
           alt="image d'illustration création assos"
+          loading="lazy"
         />
       </div>
 
@@ -218,8 +234,9 @@
 
         <img
           class="section_img radius-large"
-          src=""
+          src="./assets/images/whoweare/atelier-4.webp"
           alt="image d'illustration concept assos"
+          loading="lazy"
         />
       </div>
 
@@ -238,8 +255,9 @@
 
         <img
           class="section_img radius-large"
-          src=""
+          src="./assets/images/whoweare/écocitoyenneté-2.webp"
           alt="image d'illustration nos action assos"
+          loading="lazy"
         />
       </div>
 
@@ -259,8 +277,9 @@
 
         <img
           class="section_img radius-large"
-          src=""
+          src="./assets/images/whoweare/atelier-1.webp"
           alt="image d'illustration nos valeurs assos"
+          loading="lazy"
         />
       </div>
     </div>
@@ -269,7 +288,116 @@
     <div class="numbers" id="numbers"></div>
 
     <!-- Events -->
-    <div class="events" id="events"></div>
+    <div class="events padding-y-large padding-x-large gap-x-large" id="events">
+      <!-- title -->
+      <div class="events_header gap-x-large">
+        <h2 class="font-h2-bold">Nos prochains évènements</h2>
+        <img
+          class="events_header-img"
+          src="./assets/underlines/events.svg"
+          alt="separation line"
+          role="img"
+          loading="lazy"
+        />
+        <p class="events_header-text">
+          Retrouver ici une sélection des prochains ateliers et rendez-vous à
+          venir, n’hésiter pas non plus à nous suivre sur les réseaux sociaux
+          pour être informer des dernières nouveauté et des nombreux évènements
+          en préparation.
+        </p>
+      </div>
+
+      <!-- carrousel -->
+      <div
+        class="events_carrousel"
+        role="region"
+        aria-roledescription="carrousel"
+        aria-label="Nos prochains évènements"
+      >
+        <div class="events_carrousel-list">
+          <button
+            class="button events_carrousel-arrow events_carrousel-arrow--prev"
+            type="button"
+            aria-label="Voir l’évènement précédent"
+            aria-controls="eventsCarrouselTrack"
+          >
+            <img
+              src="./assets/icons/angle-left.svg"
+              alt=""
+              width="30"
+              height="30"
+            />
+          </button>
+
+          <ul
+            class="events_carrousel-track"
+            id="eventsCarrouselTrack"
+            tabindex="0"
+            aria-label="Diapositives des évènements"
+          >
+            <li class="events_carrousel-slide">
+              <img
+                loading="lazy"
+                class="events_carrousel-img"
+                src="./assets/images/events/atelier-3.webp"
+                alt="image d'illustration du carrousel des prochains évènements"
+              />
+            </li>
+            <li class="events_carrousel-slide">
+              <img
+                loading="lazy"
+                class="events_carrousel-img"
+                src="./assets/images/events/festival-1.webp"
+                alt="image d'illustration du carrousel des prochains évènements"
+              />
+            </li>
+            <li class="events_carrousel-slide">
+              <img
+                loading="lazy"
+                class="events_carrousel-img"
+                src="./assets/images/events/parc-1.webp"
+                alt="image d'illustration du carrousel des prochains évènements"
+              />
+            </li>
+            <li class="events_carrousel-slide">
+              <img
+                loading="lazy"
+                class="events_carrousel-img"
+                src="./assets/images/events/ville-1.webp"
+                alt="image d'illustration du carrousel des prochains évènements"
+              />
+            </li>
+          </ul>
+
+          <button
+            class="button events_carrousel-arrow events_carrousel-arrow--next"
+            type="button"
+            aria-label="Voir l’évènement suivant"
+            aria-controls="eventsCarrouselTrack"
+          >
+            <img
+              src="./assets/icons/angle-right.svg"
+              alt=""
+              width="30"
+              height="30"
+            />
+          </button>
+        </div>
+
+        <div
+          class="events_carrousel-dots"
+          role="group"
+          aria-label="Navigation du carrousel"
+        ></div>
+      </div>
+
+      <button
+        class="events_button button Ombre_Mobile_small font-h3-bold radius-large"
+        type="button"
+      >
+        Retrouvez notre agenda
+      </button>
+    </div>
 
     <!-- Partners -->
     <div class="partners" id="partners"></div>
@@ -277,13 +405,14 @@
     <!-- CTA -->
     <div class="cta padding-y-large padding-x-large gap-x-large" id="cta">
       <div class="cta_mobile">
-        <!-- header -->
+        <!-- title -->
         <div class="cta_header gap-x-large">
           <h2 class="font-h2-bold">Rejoignez nous !</h2>
           <img
             src="./assets/underlines/CTA.svg"
             alt="separation line"
             role="img"
+            loading="lazy"
           />
         </div>
 
@@ -296,7 +425,12 @@
             <br />
             Mais notre travail n’est pas terminé !
           </p>
-          <img alt="image d'illustration de la section 'Rejoignez-nous'" />
+          <img
+            class="section_img"
+            src="./assets/images/cta/écocitoyenneté-3.webp"
+            alt="image d'illustration de la section 'Rejoignez-nous'"
+            loading="lazy"
+          />
         </div>
 
         <!-- section 2 -->
@@ -310,7 +444,12 @@
             Plus que jamais, l’éducation et les actions concrètes sont
             essentielles pour faire face aux défis de demain.
           </p>
-          <img alt="image d'illustration de la section 'Rejoignez-nous'" />
+          <img
+            class="section_img"
+            src="./assets/images/cta/atelier-4.webp"
+            alt="image d'illustration de la section 'Rejoignez-nous'"
+            loading="lazy"
+          />
         </div>
 
         <!-- section 3 -->
@@ -320,7 +459,12 @@
             de l’écocitoyenneté et à sensibiliser chacun à l’impact de nos
             gestes quotidiens sur la planète. Rejoignez-nous : c’est gratuit !
           </p>
-          <img alt="image d'illustration de la section 'Rejoignez-nous'" />
+          <img
+            class="section_img"
+            src="./assets/images/cta/écocitoyenneté-1.webp"
+            alt="image d'illustration de la section 'Rejoignez-nous'"
+            loading="lazy"
+          />
         </div>
 
         <button
@@ -332,9 +476,24 @@
       </div>
 
       <div class="cta_img-desktop">
-        <img class="Ombre_Desktop_medium" src="" alt="image d'illustration de la section 'Rejoignez-nous'" />
-        <img class="Ombre_Desktop_medium" src="" alt="image d'illustration de la section 'Rejoignez-nous'" />
-        <img class="Ombre_Desktop_medium" src="" alt="image d'illustration de la section 'Rejoignez-nous'" />
+        <img
+          class="Ombre_Desktop_medium"
+          src="./assets/images/cta/écocitoyenneté-3.webp"
+          alt="image d'illustration de la section 'Rejoignez-nous'"
+          loading="lazy"
+        />
+        <img
+          class="Ombre_Desktop_medium"
+          src="./assets/images/cta/atelier-4.webp"
+          alt="image d'illustration de la section 'Rejoignez-nous'"
+          loading="lazy"
+        />
+        <img
+          class="Ombre_Desktop_medium"
+          src="./assets/images/cta/écocitoyenneté-1.webp"
+          alt="image d'illustration de la section 'Rejoignez-nous'"
+          loading="lazy"
+        />
       </div>
     </div>
 

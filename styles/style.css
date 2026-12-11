@@ -3,9 +3,7 @@
 /*  Document  */
 
 html {
-  /* Défilement fluide vers les ancres (#whoweare, #events, …) */
   scroll-behavior: smooth;
-  /* Évite que le contenu passe sous la navbar sticky */
   scroll-padding-top: var(--navbar-height, 120px);
   -webkit-text-size-adjust: 100%;
 }
@@ -85,6 +83,50 @@ video {
   height: auto;
 }
 
+/* Images d'illustration des sections */
+
+.section_img {
+  width: 100%;
+  max-width: var(--section-img-width);
+  height: var(--section-img-height);
+  margin-inline: auto;
+  object-fit: cover;
+  object-position: center;
+
+  -webkit-mask-image:
+    linear-gradient(
+      to right,
+      transparent,
+      #000 var(--section-img-feather),
+      #000 calc(100% - var(--section-img-feather)),
+      transparent
+    ),
+    linear-gradient(
+      to bottom,
+      transparent,
+      #000 var(--section-img-feather),
+      #000 calc(100% - var(--section-img-feather)),
+      transparent
+    );
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(
+      to right,
+      transparent,
+      #000 var(--section-img-feather),
+      #000 calc(100% - var(--section-img-feather)),
+      transparent
+    ),
+    linear-gradient(
+      to bottom,
+      transparent,
+      #000 var(--section-img-feather),
+      #000 calc(100% - var(--section-img-feather)),
+      transparent
+    );
+  mask-composite: intersect;
+}
+
 /*  Formulaires  */
 
 button,
@@ -114,6 +156,7 @@ button {
   color: var(--colors-font);
   text-align: center;
   text-decoration: none;
+  text-wrap: wrap;
   cursor: pointer;
   transition:
     color 0.25s ease,
@@ -143,6 +186,12 @@ button {
   line-height: 1.65;
 }
 
+.whoweare,
+.events,
+.cta {
+  margin-block: var(--section-gap);
+}
+
 /*  Divers */
 
 ::selection {
@@ -155,13 +204,5 @@ button {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms;
-    animation-iteration-count: 1;
-    transition-duration: 0.01ms;
   }
 }
