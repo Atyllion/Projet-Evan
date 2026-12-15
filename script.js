@@ -198,6 +198,46 @@ if (carrousel) {
   // nativement : il suffit de suivre sa position pour synchroniser les points.
   track.addEventListener("scroll", updateDots, { passive: true });
 
+  // Glisser le carrousel à la souris en mobile (le tactile défile nativement).
+  let dragging = false;
+  let startX = 0;
+  let startScrollLeft = 0;
+
+  track.addEventListener("pointerdown", (event) => {
+    if (event.pointerType !== "mouse" || event.button !== 0) return;
+    if (window.matchMedia("(min-width: 1025px)").matches) return;
+
+    dragging = true;
+    startX = event.clientX;
+    startScrollLeft = track.scrollLeft;
+    track.style.scrollBehavior = "auto";
+    track.style.scrollSnapType = "none";
+    track.setPointerCapture(event.pointerId);
+  });
+
+  track.addEventListener("pointermove", (event) => {
+    if (!dragging) return;
+    track.scrollLeft = startScrollLeft - (event.clientX - startX);
+  });
+
+  function stopDrag(event) {
+    if (!dragging) return;
+
+    dragging = false;
+    track.style.scrollBehavior = "";
+    track.style.scrollSnapType = "";
+    if (track.hasPointerCapture(event.pointerId)) {
+      track.releasePointerCapture(event.pointerId);
+    }
+
+    const step = getStep();
+    if (step) goTo(Math.round(track.scrollLeft / step));
+  }
+
+  track.addEventListener("pointerup", stopDrag);
+  track.addEventListener("pointercancel", stopDrag);
+  track.addEventListener("dragstart", (event) => event.preventDefault());
+
   // Le nombre de vues change avec la largeur de l'écran.
   new ResizeObserver(buildDots).observe(track);
 

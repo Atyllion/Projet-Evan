@@ -10,6 +10,7 @@ html {
 
 body {
   min-height: 100vh;
+  overflow-x: clip;
   font-family: var(--font-family-body);
   font-size: var(--font-size-body);
   font-weight: var(--font-weight-regular);
@@ -92,39 +93,6 @@ video {
   margin-inline: auto;
   object-fit: cover;
   object-position: center;
-
-  -webkit-mask-image:
-    linear-gradient(
-      to right,
-      transparent,
-      #000 var(--section-img-feather),
-      #000 calc(100% - var(--section-img-feather)),
-      transparent
-    ),
-    linear-gradient(
-      to bottom,
-      transparent,
-      #000 var(--section-img-feather),
-      #000 calc(100% - var(--section-img-feather)),
-      transparent
-    );
-  -webkit-mask-composite: source-in;
-  mask-image:
-    linear-gradient(
-      to right,
-      transparent,
-      #000 var(--section-img-feather),
-      #000 calc(100% - var(--section-img-feather)),
-      transparent
-    ),
-    linear-gradient(
-      to bottom,
-      transparent,
-      #000 var(--section-img-feather),
-      #000 calc(100% - var(--section-img-feather)),
-      transparent
-    );
-  mask-composite: intersect;
 }
 
 /*  Formulaires  */
@@ -189,7 +157,7 @@ button {
 .whoweare,
 .events,
 .cta {
-  margin-block: var(--section-gap);
+  margin-block: var(--padding-section);
 }
 
 /*  Divers */

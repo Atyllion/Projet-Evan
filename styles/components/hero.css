@@ -1,5 +1,107 @@
 .hero {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image:
+        linear-gradient(to bottom, var(--colors-dark-green-50), var(--colors-dark-green-50)),
+        url(../../assets/images/hero/van-profil.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    .hero_aside {
+        display: none;
+    }
+
+    .hero_content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: var(--gap-large);
+
+        h1,
+        p {
+            min-width: 50%;
+            max-width: 100%;
+            color: var(--colors-white);
+        }
+
+        button {
+            border: 2px solid var(--colors-font);
+            background-color: var(--colors-white);
+            line-height: 1;        }
+
+        img {
+            width: 8vw;
+            max-width: 8vw;
+            min-width: 1rem;
+            animation: bounce 2s ease-in-out infinite;
+        }
+    }
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
 }
 
 @media (width > 1024px) {
+    .hero {
+        flex-direction: row;
+        background-image: none;
+        max-height: 80vh;
+
+        .hero_content {
+            a {
+                width: 5vw;
+
+                img {
+                    width: 100%;
+                }
+            }
+
+            h1, 
+            p {
+                color: var(--colors-font);
+            }
+        }
+
+        .hero_aside {
+            position: relative;
+            width: 25vw;
+            height: 100%;
+            flex-shrink: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+
+            .hero_image {
+                width: 100%;
+                height: 100%;
+                min-width: 0;
+                object-fit: cover;
+                object-position: center;
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background-color: var(--colors-dark-green-50);
+                pointer-events: none;
+            }
+        }
+    }
 }

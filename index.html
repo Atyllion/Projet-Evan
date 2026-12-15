@@ -60,6 +60,7 @@
           alt="logo association Evan"
           role="img"
           loading="lazy"
+          draggable="false"
         />
       </a>
 
@@ -141,43 +142,96 @@
       </ul>
 
       <!-- bottom -->
-      <div class="mobile_menu-buttons gap-large">
-        <ul class="mobile_menu-sm gap-large">
+      <div class="mobile_menu-buttons gap-x-large">
+        <ul class="mobile_menu-sm gap-x-large">
           <li>
             <a href="#">
               <img
-                src="./assets/icons/facebook.webp"
+                src="./assets/icons/facebook.svg"
                 alt="facebook logo"
                 loading="lazy"
+                draggable="false"
               />
             </a>
           </li>
           <li>
             <a href="#">
-              <img src="./assets/icons/youtube.webp" alt="youtube logo" />
+              <img
+                src="./assets/icons/youtube.svg"
+                alt="youtube logo"
+                loading="lazy"
+                draggable="false"
+              />
             </a>
           </li>
           <li>
             <a href="#">
-              <img src="./assets/icons/instagram.webp" alt="instagram logo" />
+              <img
+                src="./assets/icons/instagram.svg"
+                alt="instagram logo"
+                draggable="false"
+              />
             </a>
           </li>
         </ul>
-        <a
-          class="button Ombre_Mobile_small mobile_menu-buttons-main font-h3-bold padding-y-small padding-x-large radius-large"
+        <button
+          class="button Ombre_Mobile_small mobile_menu-buttons-main font-h4-bold padding-y-small padding-x-large radius-large"
           href="#contact"
         >
           Adhérez dès maintenant !
-        </a>
+        </button>
       </div>
     </div>
 
     <!-- Hero -->
-    <header class="hero" id="hero"></header>
+    <header class="hero">
+      <aside class="hero_aside">
+        <img
+          class="hero_image"
+          src="./assets/images/hero/reparation-vélo.jpg"
+          alt="Image aside du hero"
+        />
+      </aside>
+
+      <div class="hero_content gap-large padding-x-x-large padding-y-x-large">
+        <h1 class="hero_title font-h1">
+          L’association écocitoyenne de la ville de Poitiers
+        </h1>
+
+        <p class="hero_text font-body">
+          Bienvenue sur le site web de l’association Evan !<br />
+          Vous y retrouverez nos actions, nos prochains évènements ainsi que la
+          possibilité de s’engager à nos côtés pour un monde plus durable et
+          écocitoyen.
+        </p>
+
+        <button
+          class="items_button button Ombre_Mobile_small font-h4-bold radius-large padding-x-medium padding-y-medium"
+        >
+          adhérez dès maintenant
+        </button>
+
+        <a href="#whoweare">
+          <img
+            src="./assets/icons/angle-down.svg"
+            alt="chevron bas"
+            role="img"
+          />
+        </a>
+      </div>
+
+      <aside class="hero_aside">
+        <img
+          class="hero_image"
+          src="./assets/images/hero/van-profil.jpg"
+          alt="Image aside du hero"
+        />
+      </aside>
+    </header>
 
     <!-- Who We Are -->
     <div
-      class="whoweare padding-y-x-large padding-x-x-large gap-x-large"
+      class="whoweare padding-y-x-large padding-x-large gap-x-large"
       id="whoweare"
     >
       <!-- title -->
@@ -188,6 +242,7 @@
           alt="separation line"
           role="img"
           loading="lazy"
+          draggable="false"
         />
       </div>
 
@@ -201,8 +256,9 @@
 
             Evan a pour objectif d’aider les citoyens à réaliser des économies
             tout en aidant la planète, à travers le prisme de l’upcycling.
-            S'unir autour d'une volonté, rassembler une grande variété de profils autour d’une cause majeure et,
-            mettre en lumière les intérêts bénéfiques du recyclage et de la récupération.
+            S'unir autour d'une volonté, rassembler une grande variété de
+            profils autour d’une cause majeure et, mettre en lumière les
+            intérêts bénéfiques du recyclage et de la récupération.
           </p>
         </div>
 
@@ -220,10 +276,10 @@
           <h3 class="section_title font-h3-bold">Concept</h3>
           <p class="section_paragraph font-body">
             Le concept de l’association est d’aller à la rencontre des habitants
-            de Poitiers et de ses alentours, à bord du véhicule :
-            Evan. Il sillonne les routes dans le but de transmettre les valeurs du recyclage et de
-            l’écocitoyenneté tout en enseignant les outils et les
-            connaissances nécessaires. <br />
+            de Poitiers et de ses alentours, à bord du véhicule : Evan. Il
+            sillonne les routes dans le but de transmettre les valeurs du
+            recyclage et de l’écocitoyenneté tout en enseignant les outils et
+            les connaissances nécessaires. <br />
 
             Nous pensons que l’éducation est le facteur principal qui nous
             permettra d’agir ensemble pour la planète en tant que citoyens et,
@@ -244,11 +300,11 @@
         <div class="section_text gap-medium">
           <h3 class="section_title font-h3-bold">Nos actions</h3>
           <p class="section_paragraph font-body">
-            Nous intervenons au plus près de chez vous, à travers divers ateliers et
-            rendez-vous partout à Poitiers. Nous nous déplaçons sur place et,
-            grâce à une équipe hybride composée de bénévoles engagés et
-            d’experts en tout genre, nous vous aidons à réparer et à apprendre à
-            réparer vos objets.
+            Nous intervenons au plus près de chez vous, à travers divers
+            ateliers et rendez-vous partout à Poitiers. Nous nous déplaçons sur
+            place et, grâce à une équipe hybride composée de bénévoles engagés
+            et d’experts en tout genre, nous vous aidons à réparer et à
+            apprendre à réparer vos objets.
           </p>
         </div>
 
@@ -268,8 +324,8 @@
             L’écocitoyenneté est la valeur fondatrice de l’association. C’est
             elle qui nous a donné envie de partager nos savoirs et de nous
             investir pour l’environnement. Cette valeur est à mi-chemin entre
-            les valeurs environnementales, qui visent à protéger la nature, et les
-            valeurs citoyennes, qui mettent en avant le vivre-ensemble et la
+            les valeurs environnementales, qui visent à protéger la nature, et
+            les valeurs citoyennes, qui mettent en avant le vivre-ensemble et la
             solidarité.
           </p>
         </div>
@@ -287,7 +343,10 @@
     <div class="numbers" id="numbers"></div>
 
     <!-- Events -->
-    <div class="events padding-y-large padding-x-large gap-x-large" id="events">
+    <div
+      class="events padding-y-x-large padding-x-large padding-y-large gap-x-large"
+      id="events"
+    >
       <!-- title -->
       <div class="events_header gap-x-large">
         <h2 class="font-h2-bold">Nos prochains évènements</h2>
@@ -297,6 +356,7 @@
           alt="separation line"
           role="img"
           loading="lazy"
+          draggable="false"
         />
         <p class="events_header-text">
           Retrouver ici une sélection des prochains ateliers et rendez-vous à
@@ -391,7 +451,7 @@
       </div>
 
       <button
-        class="events_button button Ombre_Mobile_small font-h3-bold radius-large"
+        class="events_button button Ombre_Mobile_small font-h4-bold radius-large padding-x-medium padding-y-medium"
         type="button"
       >
         Retrouvez notre agenda
@@ -402,8 +462,8 @@
     <div class="partners" id="partners"></div>
 
     <!-- CTA -->
-    <div class="cta padding-y-large padding-x-large gap-x-large" id="cta">
-      <div class="cta_mobile">
+    <div class="cta padding-y-x-large padding-x-large gap-x-large" id="cta">
+      <div class="cta_mobile padding-x-medium padding-y-medium">
         <!-- title -->
         <div class="cta_header gap-x-large">
           <h2 class="font-h2-bold">Rejoignez nous !</h2>
@@ -412,15 +472,16 @@
             alt="separation line"
             role="img"
             loading="lazy"
+            draggable="false"
           />
         </div>
 
         <!-- section 1 -->
         <div class="cta_section gap-x-large">
           <p class="cta_section-paragraph font-body">
-            En 2026, Evan a plus que jamais grandi, grâce au
-            dévouement de dizaines de bénévoles et de professionnels, dans toute
-            la Vienne et ailleurs en France. <br />
+            En 2026, Evan a plus que jamais grandi, grâce au dévouement de
+            dizaines de bénévoles et de professionnels, dans toute la Vienne et
+            ailleurs en France. <br />
             <br />
             Mais notre travail n’est pas terminé !
           </p>
@@ -467,7 +528,7 @@
         </div>
 
         <button
-          class="button cta_button Ombre_Mobile_small font-h3-bold radius-large"
+          class="button cta_button Ombre_Mobile_small font-h4-bold radius-large padding-x-medium padding-y-medium"
           type="button"
         >
           adhérez dès maintenant !
@@ -500,6 +561,110 @@
     <div class="contact" id="contact"></div>
 
     <!-- Footer -->
-    <footer class="footer" id="footer"></footer>
+    <footer
+      class="footer padding-y-x-large padding-x-large gap-x-large"
+      id="footer"
+    >
+      <div class="footer_top padding-x-medium padding-y-medium gap-large">
+        <a href="#">
+          <img
+            src="./assets/logo/Logo-Evan.webp"
+            alt="logo footer Evan"
+            role="img"
+            draggable="false"
+            loading="lazy"
+          />
+        </a>
+
+        <div class="footer_top-text padding-y-large gap-medium">
+          <p class="footer_top-slogan font-body-italic">
+            Là où tes objets reprennent vie
+          </p>
+          <p class="footer_top-p font-body-bold">..., 86000 Poitiers</p>
+        </div>
+      </div>
+
+      <div class="footer_lists padding-x-medium padding-y-medium gap-x-large">
+        <!-- Navigation -->
+        <div class="footer_nav gap-large">
+          <h3 class="font-h3-bold">Navigation</h3>
+          <ul class="footer_nav-list gap-small">
+            <li class="nav_list-element">
+              <a href="#whoweare">
+                <p class="font-body">Qui sommes Nous ?</p>
+              </a>
+            </li>
+
+            <li class="nav_list-element">
+              <a href="#numbers">
+                <p class="font-body">Les Chiffres clés</p>
+              </a>
+            </li>
+
+            <li class="nav_list-element">
+              <a href="#events">
+                <p class="font-body">Agenda</p>
+              </a>
+            </li>
+
+            <li class="nav_list-element">
+              <a href="#partners">
+                <p class="font-body">Nos Partenaires</p>
+              </a>
+            </li>
+
+            <li class="nav_list-element">
+              <a href="#contact">
+                <p class="font-body">Contact</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Mention Légales -->
+        <div class="footer_legal">
+          <a href="#footer"><h3 class="font-h3-bold">Mention légales</h3></a>
+        </div>
+
+        <!-- Suivez nous -->
+        <div class="footer_sm gap-large">
+          <h3 class="font-h3-bold">Suivez nous</h3>
+          <div class="gap-large">
+            <a href="#footer">
+              <img
+                src="./assets/icons/instagram.svg"
+                alt="Instagram logo footer"
+                role="img"
+                draggable="false"
+              />
+            </a>
+
+            <a href="#footer">
+              <img
+                src="./assets/icons/youtube.svg"
+                alt="Youtube logo footer"
+                role="img"
+                draggable="false"
+              />
+            </a>
+
+            <a href="#footer">
+              <img
+                src="./assets/icons/facebook.svg"
+                alt="Facebook logo footer"
+                role="img"
+                draggable="false"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer_bottom">
+        <p class="footer_bottom-text Special_2">
+          Association Evan 2026 | tous droits reservés
+        </p>
+      </div>
+    </footer>
   </body>
 </html>

@@ -1,7 +1,7 @@
 .navbar {
     position: sticky;
     top: 0;
-    z-index: 10;
+    z-index: 20;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -65,7 +65,7 @@ body.menu-open .mobile_menu {
     align-items: center;
     justify-content: space-between;
 
-    >img {
+    > img {
         display: block;
         width: 150px;
         height: 100px;
@@ -109,6 +109,10 @@ body.menu-open .mobile_menu {
     flex-direction: column;
     align-items: flex-start;
     width: 100%;
+
+    button {
+        text-wrap: wrap;
+    }
 }
 
 .mobile_menu-sm {
@@ -119,7 +123,7 @@ body.menu-open .mobile_menu {
 
     img {
         display: block;
-        width: 40px;
+        width: 50px;
         aspect-ratio: 1/1;
         object-fit: contain;
     }

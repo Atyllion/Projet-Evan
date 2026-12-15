@@ -24,7 +24,6 @@
     border: 2px solid var(--colors-font);
     background-color: var(--colors-white);
     line-height: 1;
-    padding: var(--padding-y-large) var(--padding-x-large);
   }
 
   /* ---------- Carrousel ---------- */
@@ -35,7 +34,6 @@
     align-items: center;
     gap: var(--gap-x-large);
     width: 100%;
-    /* Garde une taille de carte raisonnable sur les écrans intermédiaires. */
     max-width: 420px;
     margin-inline: auto;
     padding-inline: 10px;
@@ -126,7 +124,6 @@
       width 0.3s ease,
       height 0.3s ease;
 
-    /* Zone de clic plus confortable que le visuel de 10px. */
     &::before {
       content: "";
       position: absolute;
@@ -145,6 +142,16 @@
   .events {
     .events_carrousel {
       max-width: none;
+
+      .events_carrousel-img {
+        filter: blur(3px);
+        cursor: pointer;
+        transition: 0.3s ease;
+
+        &:hover {
+          filter: blur(0);
+        }
+      }
 
       .events_carrousel-list {
         padding: var(--padding-y-small) var(--padding-x-small);

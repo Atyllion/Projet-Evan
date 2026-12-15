@@ -3,6 +3,8 @@
     flex-direction: column;
     align-items: center;
     gap: var(--gap-x-large);
+    background-image: url(../../assets/patterns/grunge-light.webp);
+    background-repeat: repeat;
 
     .cta_mobile {
         display: flex;
@@ -42,7 +44,6 @@
         border: 2px solid var(--colors-font);
         background-color: var(--colors-white);
         line-height: 1;
-        padding: var(--padding-y-large) var(--padding-x-large);
     }
 
     .cta_img-desktop {
@@ -54,14 +55,12 @@
     .cta {
         flex-direction: row;
         justify-content: center;
-        padding-block: var(--padding-y-x-large);
 
         .cta_mobile {
             align-items: flex-start;
             flex: 0 1 543px;
             width: 543px;
             max-width: 100%;
-            padding: var(--padding-y-medium) var(--padding-x-medium);
         }
 
         .cta_header {
@@ -115,8 +114,10 @@
             }
 
             img:nth-child(3) {
-                left: 35%; /* 2.3 */
-                top: 35%; /* 2.2*/
+                left: 35%;
+                /* 2.3 */
+                top: 35%;
+                /* 2.2*/
                 z-index: 0;
             }
         }
