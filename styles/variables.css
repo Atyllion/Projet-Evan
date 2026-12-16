@@ -113,7 +113,7 @@
   --padding-y-large: 14px;
   --padding-y-x-large: 20px;
 
-  --padding-section: 30px;
+  --padding-section: 50px;
 
   /* radius */
   --radius-small: 10px;
@@ -167,7 +167,7 @@
     --padding-y-large: 20px;
     --padding-y-x-large: 25px;
 
-    --padding-section: 40px;
+    --padding-section: 75px;
 
     --radius-small: 12px;
     --radius-medium: 16px;
@@ -300,6 +300,10 @@
 
 .padding-y-x-large {
   padding-block: var(--padding-y-x-large);
+}
+
+.padding-section {
+  padding-block: var(--padding-section);
 }
 
 .gap-none {
