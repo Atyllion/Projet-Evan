@@ -310,7 +310,7 @@
 }
 
 .padding-section {
-  padding-block: var(--padding-section);
+  padding: var(--padding-section) var(--padding-x-large);
 }
 
 .gap-none {
