@@ -175,7 +175,7 @@
           </li>
         </ul>
         <button
-          class="button Ombre_Mobile_small mobile_menu-buttons-main font-h4-bold padding-y-small padding-x-large radius-large"
+          class="button shadow-small mobile_menu-buttons-main font-h4-bold padding-y-small padding-x-large radius-large"
           href="#contact"
         >
           Adhérez dès maintenant !
@@ -206,7 +206,7 @@
         </p>
 
         <button
-          class="items_button button Ombre_Mobile_small font-h4-bold radius-large padding-x-medium padding-y-medium"
+          class="items_button button shadow-small font-h4-bold radius-large padding-x-medium padding-y-medium"
         >
           adhérez dès maintenant
         </button>
@@ -337,7 +337,38 @@
     </div>
 
     <!-- Key Numbers -->
-    <div class="numbers" id="numbers"></div>
+    <div class="numbers padding-section gap-x-large" id="numbers">
+
+      <!-- Title -->
+      <div class="numbers_header padding-x-x-large padding-y-x-large gap-x-large">
+        <h2 class="numbers_header-title font-h2-bold">Quelques chiffre clés</h2>
+        <img class="numbers_header-img" src="./assets/underlines/numbers.svg" alt="underline numbers" role="img">
+      </div>
+
+      <!-- Sections -->
+       <div class="numbers_body gap-large">
+        <div class="numbers_body-section shadow-small radius-large padding-x-large padding-y-large gap-large">
+          <p class="Special_1">20</p>
+          <p class="font-body-italic">Ateliers réalisés en 2026</p>
+        </div>
+
+        <div class="numbers_body-section shadow-small radius-large padding-x-large padding-y-large gap-large">
+          <p class="Special_1">110</p>
+          <p class="font-body-italic">Membres actifs dans l’association <br> depuis sa création</p>
+        </div>
+
+        <div class="numbers_body-section shadow-small radius-large padding-x-large padding-y-large gap-large">
+          <p class="Special_1">30</p>
+          <p class="font-body-italic">Nouveaux adhérant depuis 2025</p>
+        </div>
+
+        <div class="numbers_body-section shadow-small radius-large padding-x-large padding-y-large gap-large">
+          <p class="Special_1">3</p>
+          <p class="font-body-italic">Évenements créer en 2026</p>
+        </div>
+
+       </div>
+    </div>
 
     <!-- Events -->
     <div class="events padding-section gap-x-large" id="events" >
@@ -445,7 +476,7 @@
       </div>
 
       <button
-        class="events_button button Ombre_Mobile_small font-h4-bold radius-large padding-x-medium padding-y-medium"
+        class="events_button button shadow-small font-h4-bold radius-large padding-x-medium padding-y-medium"
         type="button"
       >
         Retrouvez notre agenda
@@ -522,7 +553,7 @@
         </div>
 
         <button
-          class="button cta_button Ombre_Mobile_small font-h4-bold radius-large padding-x-medium padding-y-medium"
+          class="button cta_button shadow-small font-h4-bold radius-large padding-x-medium padding-y-medium"
           type="button"
         >
           adhérez dès maintenant !
@@ -531,19 +562,19 @@
 
       <div class="cta_img-desktop">
         <img
-          class="Ombre_Desktop_medium"
+          class="shadow-medium"
           src="./assets/images/cta/écocitoyenneté-3.webp"
           alt="image d'illustration de la section 'Rejoignez-nous'"
           loading="lazy"
         />
         <img
-          class="Ombre_Desktop_medium"
+          class="shadow-medium"
           src="./assets/images/cta/atelier-4.webp"
           alt="image d'illustration de la section 'Rejoignez-nous'"
           loading="lazy"
         />
         <img
-          class="Ombre_Desktop_medium"
+          class="shadow-medium"
           src="./assets/images/cta/écocitoyenneté-1.webp"
           alt="image d'illustration de la section 'Rejoignez-nous'"
           loading="lazy"
@@ -554,99 +585,104 @@
     <!-- contact -->
     <div class="contact" id="contact"></div>
 
+    <!-- 
+    - Plus petit footer en desktop (logo en row à côté de la list)
+    -->
     <!-- Footer -->
     <footer class="footer padding-section gap-x-large" id="footer" >
-      <div class="footer_top padding-x-large padding-y-large gap-large">
-        <a href="#">
-          <img
-            src="./assets/logo/Logo-Evan.webp"
-            alt="logo footer Evan"
-            role="img"
-            draggable="false"
-            loading="lazy"
-          />
-        </a>
+      <div class="footer_content padding-x-x-large">
+        <div class="footer_top padding-x-large padding-y-large gap-large">
+          <a href="#">
+            <img
+              src="./assets/logo/Logo-Evan.webp"
+              alt="logo footer Evan"
+              role="img"
+              draggable="false"
+              loading="lazy"
+            />
+          </a>
 
-        <div class="footer_top-text padding-y-large gap-medium">
-          <p class="footer_top-slogan font-body-italic">
-            Là où tes objets reprennent vie
-          </p>
-          <p class="footer_top-p font-body-bold">..., 86000 Poitiers</p>
-        </div>
-      </div>
-
-      <div class="footer_lists padding-x-large padding-y-large gap-x-large">
-        <!-- Navigation -->
-        <div class="footer_nav gap-large">
-          <h3 class="font-h3-bold">Navigation</h3>
-          <ul class="footer_nav-list gap-small">
-            <li class="nav_list-element">
-              <a href="#whoweare">
-                <p class="font-body">Qui sommes Nous ?</p>
-              </a>
-            </li>
-
-            <li class="nav_list-element">
-              <a href="#numbers">
-                <p class="font-body">Les Chiffres clés</p>
-              </a>
-            </li>
-
-            <li class="nav_list-element">
-              <a href="#events">
-                <p class="font-body">Agenda</p>
-              </a>
-            </li>
-
-            <li class="nav_list-element">
-              <a href="#partners">
-                <p class="font-body">Nos Partenaires</p>
-              </a>
-            </li>
-
-            <li class="nav_list-element">
-              <a href="#contact">
-                <p class="font-body">Contact</p>
-              </a>
-            </li>
-          </ul>
+          <div class="footer_top-text">
+            <p class="footer_top-slogan font-body-italic">
+              Là où tes objets reprennent vie
+            </p>
+            <p class="footer_top-p font-body-bold">..., 86000 Poitiers</p>
+          </div>
         </div>
 
-        <!-- Mention Légales -->
-        <div class="footer_legal">
-          <a href="#footer"><h3 class="font-h3-bold">Mention légales</h3></a>
-        </div>
+        <div class="footer_lists padding-x-large padding-y-large gap-x-large">
+          <!-- Navigation -->
+          <div class="footer_nav gap-large">
+            <h3 class="font-h3-bold">Navigation</h3>
+            <ul class="footer_nav-list gap-small">
+              <li class="nav_list-element">
+                <a href="#whoweare">
+                  <p class="font-body">Qui sommes Nous ?</p>
+                </a>
+              </li>
 
-        <!-- Suivez nous -->
-        <div class="footer_sm gap-large">
-          <h3 class="font-h3-bold">Suivez nous</h3>
-          <div class="gap-large">
-            <a href="#footer">
-              <img
-                src="./assets/icons/instagram.svg"
-                alt="Instagram logo footer"
-                role="img"
-                draggable="false"
-              />
-            </a>
+              <li class="nav_list-element">
+                <a href="#numbers">
+                  <p class="font-body">Les Chiffres clés</p>
+                </a>
+              </li>
 
-            <a href="#footer">
-              <img
-                src="./assets/icons/youtube.svg"
-                alt="Youtube logo footer"
-                role="img"
-                draggable="false"
-              />
-            </a>
+              <li class="nav_list-element">
+                <a href="#events">
+                  <p class="font-body">Agenda</p>
+                </a>
+              </li>
 
-            <a href="#footer">
-              <img
-                src="./assets/icons/facebook.svg"
-                alt="Facebook logo footer"
-                role="img"
-                draggable="false"
-              />
-            </a>
+              <li class="nav_list-element">
+                <a href="#partners">
+                  <p class="font-body">Nos Partenaires</p>
+                </a>
+              </li>
+
+              <li class="nav_list-element">
+                <a href="#contact">
+                  <p class="font-body">Contact</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Mention Légales -->
+          <div class="footer_legal">
+            <a href="#footer"><h3 class="font-h3-bold">Mention légales</h3></a>
+          </div>
+
+          <!-- Suivez nous -->
+          <div class="footer_sm gap-large">
+            <h3 class="font-h3-bold">Suivez nous</h3>
+            <div class="gap-large">
+              <a href="#footer">
+                <img
+                  src="./assets/icons/instagram.svg"
+                  alt="Instagram logo footer"
+                  role="img"
+                  draggable="false"
+                />
+              </a>
+
+              <a href="#footer">
+                <img
+                  src="./assets/icons/youtube.svg"
+                  alt="Youtube logo footer"
+                  role="img"
+                  draggable="false"
+                />
+              </a>
+
+              <a href="#footer">
+                <img
+                  src="./assets/icons/facebook.svg"
+                  alt="Facebook logo footer"
+                  role="img"
+                  draggable="false"
+                />
+              </a>
+            </div>
           </div>
         </div>
       </div>

@@ -4,6 +4,12 @@
     background-image: url(../../assets/patterns/wave-lime_green&cream.webp);
     background-repeat: repeat;
 
+    .footer_content {
+        display: flex;
+        flex-direction: column;
+        gap: var(--gap-x-large);
+    }
+
     .footer_top {
         display: flex;
         flex-direction: column;
@@ -63,20 +69,30 @@
 
 @media (width > 1024px) {
     .footer {
-        .footer_top {
+
+        .footer_content {
             flex-direction: row;
             justify-content: center;
+            align-items: flex-start;
+        }
+
+        .footer_top {
+            flex-direction: column;
 
             img {
                 width: 300px;
+            }
+
+            .footer_top-text {
+                width: 100%;
             }
         }
 
         .footer_lists {
             flex-direction: row;
-            justify-content: center;
 
             .footer_nav-list {
+
                 a {
                     color: var(--colors-font);
                     text-decoration: underline;
@@ -93,7 +109,14 @@
 
             .footer_sm {
                 div {
-                    justify-content: center;
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    grid-template-rows: repeat(2, 1fr);
+                    justify-items: center;
+                    align-items: center;
+
+                    height: 100%;
+                    width: 100%;
 
                     img {
                         height: 4rem;

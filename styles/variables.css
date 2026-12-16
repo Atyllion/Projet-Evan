@@ -147,6 +147,10 @@
   --section-img-width: 500px;
   --section-img-height: 300px;
   --section-img-feather: 8px;
+
+  /* shadows */
+  --shadow-small: 3px 3px 3px 3px rgba(0, 0, 0, 0.25);
+  --shadow-medium: 6px 6px 6px rgba(0, 0, 0, 0.5);
 }
 
 @media (width > 1024px) {
@@ -188,6 +192,9 @@
     --margin-y-large: 20px;
 
     --section-img-feather: 12px;
+
+    --shadow-small: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    --shadow-medium: 4px 4px 8px rgba(0, 0, 0, 0.8);
   }
 }
 
@@ -394,18 +401,10 @@
 
 /* Effet */
 
-.Ombre_Desktop_small {
-  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+.shadow-small {
+  box-shadow: var(--shadow-small);
 }
 
-.Ombre_Desktop_medium {
-  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.8);
-}
-
-.Ombre_Mobile_small {
-  box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 0.25);
-}
-
-.Ombre_Mobile_medium {
-  box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.5);
+.shadow-medium {
+  box-shadow: var(--shadow-medium);
 }
