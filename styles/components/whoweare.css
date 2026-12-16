@@ -1,5 +1,57 @@
 .whoweare {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(../../assets/patterns/paper-fiber-light.webp);
+    background-size: cover;
+    background-repeat: repeat;
+
+    .whoweare_header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+
+        img {
+            width: 500px;
+            min-width: 200px;
+        }
+    }
 }
 
-@media (width > 1440) {
+.whoweare_section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+
+    .section_title {
+        width: 100%;
+    }
+
+    .section_text {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (width > 1024px) {
+    .whoweare_section {
+        flex-direction: row;
+        max-width: 1000px;
+    }
+
+    .whoweare {
+
+        .concept {
+            flex-direction: row-reverse;
+        }
+
+        .values {
+            flex-direction: row-reverse;
+        }
+    }
 }

@@ -1,5 +1,110 @@
 .footer {
+    display: flex;
+    flex-direction: column;
+    background-image: url(../../assets/patterns/wave-lime_green&cream.webp);
+    background-repeat: repeat;
+
+    .footer_top {
+        display: flex;
+        flex-direction: column;
+
+        .footer_top-text {
+            width: 60%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        img {
+            width: 150px;
+            aspect-ratio: 1/1;
+        }
+    }
+
+    .footer_lists {
+        display: flex;
+        flex-direction: column;
+
+        .footer_nav,
+        .footer_nav>* {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer_sm {
+            display: flex;
+            flex-direction: column;
+
+            div {
+                display: flex;
+                flex-direction: row;
+
+                img {
+                    height: 3rem;
+                    min-height: 0.5rem;
+
+                    width: auto;
+                    aspect-ratio: 1/1;
+
+                }
+            }
+        }
+    }
+
+    .footer_bottom {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: fit-content;
+    }
 }
 
-@media (width > 1440) {
+@media (width > 1024px) {
+    .footer {
+        .footer_top {
+            flex-direction: row;
+            justify-content: center;
+
+            img {
+                width: 300px;
+            }
+        }
+
+        .footer_lists {
+            flex-direction: row;
+            justify-content: center;
+
+            .footer_nav-list {
+                a {
+                    color: var(--colors-font);
+                    text-decoration: underline;
+                    text-decoration-color: transparent;
+                    text-underline-offset: 4px;
+                    transition: text-decoration-color 250ms ease, color 250ms ease;
+
+                    &:hover,
+                    &:focus-visible {
+                        text-decoration-color: currentColor;
+                    }
+                }
+            }
+
+            .footer_sm {
+                div {
+                    justify-content: center;
+
+                    img {
+                        height: 4rem;
+                        transition: transform 0.3s ease;
+
+                        &:hover {
+                            transform: translateY(-10px);
+                        }
+                    }
+                }
+            }
+        }
+    }
 }
