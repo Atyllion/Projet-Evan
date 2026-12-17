@@ -30,10 +30,11 @@
             color: var(--colors-white);
         }
 
-        button {
+        .items_button {
             border: 2px solid var(--colors-font);
             background-color: var(--colors-white);
-            line-height: 1;        }
+            line-height: 1;
+        }
 
         img {
             width: 8vw;
@@ -63,7 +64,7 @@
         max-height: 80vh;
 
         .hero_content {
-            a {
+            .hero_content-scroll {
                 width: 5vw;
 
                 img {
@@ -99,7 +100,7 @@
                 content: "";
                 position: absolute;
                 inset: 0;
-                background-color: var(--colors-dark-green-50);
+                background-color: var(--colors-lime-green-25);
                 pointer-events: none;
             }
         }

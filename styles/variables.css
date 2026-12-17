@@ -79,8 +79,10 @@
 
   --colors-lime-green: #9abc04;
   --colors-lime-green-50: rgba(154, 188, 4, 0.50);
+  --colors-lime-green-25: rgba(154, 188, 4, 0.50);
   --colors-dark-green: #19532b;
   --colors-dark-green-50: rgba(25, 83, 43, 0.50);
+  --colors-dark-green-25: rgba(25, 83, 43, 0.25);
   --colors-cream: #F3E8CC;
   --colors-carrot: #F86015;
   --colors-yellow: #FFCA22;

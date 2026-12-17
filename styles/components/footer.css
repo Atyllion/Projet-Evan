@@ -1,7 +1,7 @@
 .footer {
     display: flex;
     flex-direction: column;
-    background-image: url(../../assets/patterns/wave-lime_green&cream.webp);
+    background-color: var(--colors-cream) ;
     background-repeat: repeat;
 
     .footer_content {
