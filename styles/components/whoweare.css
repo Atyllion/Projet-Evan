@@ -2,7 +2,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-image: url(../../assets/patterns/paper-fiber-light.webp);
+    background-color: #F3E8CC ;
     background-size: cover;
     background-repeat: repeat;
 
@@ -12,6 +12,10 @@
         align-items: center;
         justify-content: center;
         text-align: center;
+
+        .whoweare_header-title {
+            color: var(--colors-carrot);
+        }
 
         img {
             width: 500px;

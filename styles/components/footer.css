@@ -1,8 +1,9 @@
 .footer {
     display: flex;
     flex-direction: column;
-    background-color: var(--colors-cream) ;
+    background-color:#11381d  ;
     background-repeat: repeat;
+    color: var(--colors-white);
 
     .footer_content {
         display: flex;
@@ -30,22 +31,11 @@
     .footer_lists {
         display: flex;
         flex-direction: column;
-        align-items: flex-start;
-
-        > * {
-            width: fit-content;
-            height: fit-content;
-        }
 
         .footer_nav,
         .footer_nav>* {
             display: flex;
             flex-direction: column;
-        }
-
-        .footer_legal {
-            display: flex;
-            width: 200px;
         }
 
         .footer_sm {
@@ -91,7 +81,8 @@
             flex-direction: column;
 
             img {
-                width: 300px;
+                width: 230px;
+                height: auto;
             }
 
             .footer_top-text {
@@ -105,7 +96,7 @@
             .footer_nav-list {
 
                 a {
-                    color: var(--colors-font);
+                    color: var(--colors-white);
                     text-decoration: underline;
                     text-decoration-color: transparent;
                     text-underline-offset: 4px;
@@ -120,13 +111,12 @@
 
             .footer_sm {
                 div {
-                    display: grid;
-                    grid-template-columns: repeat(2, 1fr);
-                    grid-template-rows: repeat(2, 1fr);
-                    justify-items: center;
+                    display: flex;
+                    flex-direction: row;
                     align-items: center;
-
-                    height: 100%;
+                    justify-content: flex-start;
+                    gap: var(--gap-large);
+                    height: auto;
                     width: 100%;
 
                     img {

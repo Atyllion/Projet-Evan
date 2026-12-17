@@ -12,6 +12,7 @@
 
     h2 {
       text-align: center;
+      color: var(--colors-carrot);
     }
 
     img {
@@ -49,9 +50,19 @@
   .events_carrousel-arrow {
     display: none;
     flex-shrink: 0;
-    width: 30px;
-    height: 30px;
-    border-radius: var(--radius-full);
+    width: 3.25rem;
+    height: 3.25rem;
+    border: 2px solid var(--colors-font);
+    border-radius: var(--radius-large);
+    background-color: var(--colors-white);
+    box-shadow: var(--shadow-small);
+
+    &:hover,
+    &:focus-visible {
+      background-color: var(--colors-carrot);
+      border-color: var(--colors-carrot);
+      color: var(--colors-black);
+    }
 
     img {
       width: 30px;

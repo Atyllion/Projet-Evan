@@ -7,13 +7,14 @@
     align-items: center;
     justify-content: space-between;
     background-color: var(--colors-white);
+    box-shadow: var(--shadow-small);
 }
 
 .navbar_logo {
     display: block;
     flex-shrink: 0;
-    width: 150px;
-    height: 100px;
+    width: 100px;
+    height: 75px;
 
     img {
         display: block;
@@ -135,10 +136,6 @@ body.menu-open .mobile_menu {
     color: var(--colors-font);
     white-space: nowrap;
     width: 100%;
-
-    &:hover {
-        filter: brightness(0.95);
-    }
 
     &:focus-visible {
         outline: 2px solid var(--colors-dark-green);

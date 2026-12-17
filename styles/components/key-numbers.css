@@ -1,6 +1,7 @@
 .numbers {
     display: flex;
     flex-direction: column;
+    background-color: #19532b ;
 
     .numbers_header {
         display: flex;
@@ -8,6 +9,10 @@
 
         justify-content: center;
         align-items: center;
+
+        .numbers_header-title {
+            color: var(--colors-cream);
+        }
 
         img {
             max-width: 500px;
@@ -36,23 +41,32 @@
             align-items: center;
             text-align: center;
 
-            background-color: var(--colors-cream);
+            background-color: var(--colors-green);
 
             min-height: 200px;
+            height: 50vh;
+            max-height: 500px;
 
             min-width: 200px;
             width: 80vw;
-            max-width: 360px;
+            max-width: 500px;
+
+            .Special_1 {
+                color: var(--colors-carrot);
+            }
+
+            .font-body-italic {
+                color: var(--colors-dark-green);
+            }
 
             &::after {
                 content: "";
                 position: absolute;
                 inset: 0;
                 z-index: -1;
-                background-image: url(../../assets/patterns/grunge-light.webp);
+                background-color: var(--colors-white);
                 background-repeat: repeat;
                 border-radius: inherit;
-                opacity: 0.3;
                 pointer-events: none;
             }
         }
@@ -65,18 +79,17 @@
         .numbers_body {
 
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: repeat(4, minmax(0, 1fr));
             justify-items: center;
             align-items: center;
             align-self: center;
-            width: 50rem;
-            min-width: 40rem;
-            max-width: 100%;
+            width: min(100%, 90rem);
+            min-width: 0;
 
             .numbers_body-section {
                 width: 100%;
-                min-height: 240px;
-                max-width: 400px;
+                min-width: 0;
+                max-width: 500px;
                 transition: transform 0.3s ease;
 
                 &:hover {

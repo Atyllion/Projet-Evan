@@ -3,7 +3,7 @@
     flex-direction: column;
     align-items: center;
     gap: var(--gap-x-large);
-    background-image: url(../../assets/patterns/grunge-light.webp);
+    background-image: var(--colors-white);
     background-repeat: repeat;
 
     .cta_mobile {
@@ -21,6 +21,10 @@
         gap: var(--gap-x-large);
         width: 100%;
         text-align: center;
+
+        h2 {
+            color: var(--colors-carrot);
+        }
 
         img {
             width: 100%;

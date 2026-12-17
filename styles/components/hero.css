@@ -1,50 +1,83 @@
 .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
     display: flex;
     width: 100%;
     height: 100vh;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-image:
-        linear-gradient(to bottom, var(--colors-dark-green-50), var(--colors-dark-green-50)),
-        url(../../assets/images/hero/van-profil.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background: rgb(0 0 0 / 60%);
+        pointer-events: none;
+    }
 
     .hero_aside {
         display: none;
     }
 
     .hero_content {
+        position: relative;
+        z-index: 1;
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
         gap: var(--gap-large);
+        width: 80vw;
 
         h1,
         p {
             min-width: 50%;
             max-width: 100%;
             color: var(--colors-white);
+            text-align: center;
         }
 
         .items_button {
             border: 2px solid var(--colors-font);
             background-color: var(--colors-white);
             line-height: 1;
+            white-space: nowrap;
+
+            &:hover,
+            &:focus-visible {
+                background-color: var(--colors-carrot);
+                border-color: var(--colors-carrot);
+                color: var(--colors-black);
+            }
         }
 
-        img {
+        svg {
             width: 8vw;
             max-width: 8vw;
             min-width: 1rem;
+            color: var(--colors-cream);
             animation: bounce 2s ease-in-out infinite;
         }
     }
 }
-
+.hero-video {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+    transform: scale(1.12);
+    pointer-events: none;
+}
 @keyframes bounce {
 
     0%,
@@ -61,20 +94,20 @@
     .hero {
         flex-direction: row;
         background-image: none;
-        max-height: 80vh;
+        max-height: none;
 
         .hero_content {
-            .hero_content-scroll {
+            .hero_scroll-link {
                 width: 5vw;
 
-                img {
+                svg {
                     width: 100%;
                 }
             }
 
-            h1, 
+            h1,
             p {
-                color: var(--colors-font);
+                color: var(--colors-white);
             }
         }
 
@@ -100,7 +133,7 @@
                 content: "";
                 position: absolute;
                 inset: 0;
-                background-color: var(--colors-lime-green-25);
+                background-color: var(--colors-dark-green-50);
                 pointer-events: none;
             }
         }

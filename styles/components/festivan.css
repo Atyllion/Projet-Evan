@@ -1,0 +1,40 @@
+.festivan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--colors-dark-green);
+  color: var(--colors-cream);
+}
+
+.festivan_content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 42rem;
+}
+
+.festivan_title {
+  color: var(--colors-carrot);
+}
+
+.festivan_image {
+  width: 100%;
+  max-width: 42rem;
+  max-height: 28rem;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (width > 1024px) {
+  .festivan {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .festivan_content,
+  .festivan_image {
+    flex: 1 1 0;
+    max-width: 36rem;
+  }
+}

@@ -62,6 +62,11 @@ a {
     opacity 0.25s ease;
 }
 
+a:not(.button):hover,
+a:not(.button):focus-visible {
+  color: var(--colors-carrot);
+}
+
 a:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--colors-dark-green);
@@ -135,9 +140,12 @@ button {
     transform 0.25s ease;
 }
 
-.button:hover,
-.button:focus-visible {
+.button.button:hover,
+.button.button:focus-visible {
   transform: translateY(-2px);
+  background-color: var(--colors-carrot);
+  border-color: var(--colors-carrot);
+  color: var(--colors-black);
 }
 
 .button:active {
