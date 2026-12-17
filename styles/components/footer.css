@@ -30,11 +30,22 @@
     .footer_lists {
         display: flex;
         flex-direction: column;
+        align-items: flex-start;
+
+        > * {
+            width: fit-content;
+            height: fit-content;
+        }
 
         .footer_nav,
         .footer_nav>* {
             display: flex;
             flex-direction: column;
+        }
+
+        .footer_legal {
+            display: flex;
+            width: 200px;
         }
 
         .footer_sm {
